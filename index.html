@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>سجل الفرق واللاعبين</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📊 سجل النقاط والأهداف</h1>
+
+  <section>
+    <h2>🏆 الفرق</h2>
+    <ul id="teamList"></ul>
+    <input type="text" id="newTeamName" placeholder="اسم الفريق الجديد">
+    <input type="number" id="newTeamPoints" placeholder="النقاط">
+    <button onclick="addTeam()">➕ إضافة فريق</button>
+  </section>
+
+  <section>
+    <h2>⚽ اللاعبين</h2>
+    <ul id="playerList"></ul>
+    <input type="text" id="newPlayerName" placeholder="اسم اللاعب الجديد">
+    <input type="number" id="newPlayerGoals" placeholder="عدد الأهداف">
+    <button onclick="addPlayer()">➕ إضافة لاعب</button>
+  </section>
+
+  <section>
+    <h2>📅 نتائج المباريات</h2>
+    <ul id="matchList"></ul>
+  </section>
+
+  <button onclick="saveData()">💾 حفظ التعديلات</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
